@@ -293,7 +293,7 @@ Resources/
 
 ---
 
-## Recommended Learning Order
+## Tech Stack
 
 1. ASP.NET Core Web API
 2. PostgreSQL + Entity Framework Core
